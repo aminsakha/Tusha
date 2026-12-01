@@ -9,10 +9,28 @@ Tusha is an open-source Android finance app with a Persian, right-to-left interf
 
 ## Features
 
-- Review transactions detected in bank SMS and assign categories before they count in reports.
-- Explore income, spending, trends, and category totals.
-- Plan commitments, savings, and daily spending from the 10th of each Jalali month. Drafts and previous plans stay on the device.
-- Export encrypted backups or CSVs of confirmed transactions.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Bank SMS review</strong><br>
+      Confirm and categorize transactions detected in bank SMS before they count in reports.
+    </td>
+    <td width="50%" valign="top">
+      <strong>Spending reports</strong><br>
+      Track income and expenses, see trends, and explore totals by category.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Jalali monthly planning</strong><br>
+      Plan commitments, savings, and daily spending from the 10th of each Jalali month. Drafts and previous plans stay on your device.
+    </td>
+    <td width="50%" valign="top">
+      <strong>Backups and exports</strong><br>
+      Create encrypted backups or export confirmed transactions as CSV.
+    </td>
+  </tr>
+</table>
 
 ## Build and run
 
