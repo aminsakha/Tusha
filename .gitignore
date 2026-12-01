@@ -1,0 +1,59 @@
+# Gradle and Android build output
+.gradle/
+.kotlin/
+build/
+.externalNativeBuild/
+.cxx/
+captures/
+*.apk
+*.aab
+output-metadata.json
+
+# Local SDK and signing configuration
+local.properties
+keystore.properties
+signing.properties
+*.jks
+*.keystore
+google-services.json
+
+# Android Studio files generated on import or tied to this machine
+*.iml
+/.idea/caches/
+/.idea/libraries/
+/.idea/modules.xml
+/.idea/gradle.xml
+/.idea/misc.xml
+/.idea/deviceManager.xml
+/.idea/deploymentTargetSelector.xml
+/.idea/deploymentTargetDropDown.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+/.idea/render.experimental.xml
+/.idea/usage.statistics.xml
+
+# Logs, heap dumps, and operating system files
+*.log
+*.hprof
+.DS_Store
+Thumbs.db
+
+# Private Tusha inputs and exports
+/private/
+bank_transactions_clean.csv
+raw_bank_sms.xml
+sms-*.xml
+tusha-ui-reference.png
+tusha-logo.png
+*.tusha
+tusha-transactions*.csv
+
+# Local databases and generated release metadata
+*.db
+*.db-wal
+*.db-shm
+*.sqlite*
+app/release/
+.idea/
+.env
+.env.*

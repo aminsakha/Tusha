@@ -1,0 +1,11 @@
+<resources>
+    <item type="drawable" name="bank_blu">@drawable/ic_receipt_long</item>
+    <item type="drawable" name="bank_pasargad">@drawable/ic_receipt_long</item>
+    <item type="drawable" name="bank_wepod">@drawable/ic_receipt_long</item>
+    <item type="drawable" name="commitment_blu">@drawable/ic_receipt_long</item>
+    <item type="drawable" name="commitment_digi_pay">@drawable/ic_receipt_long</item>
+    <item type="drawable" name="commitment_mellat">@drawable/ic_receipt_long</item>
+    <item type="drawable" name="commitment_snapp_pay">@drawable/ic_receipt_long</item>
+    <item type="drawable" name="commitment_tapsi_pay">@drawable/ic_receipt_long</item>
+    <item type="drawable" name="commitment_wepod">@drawable/ic_receipt_long</item>
+</resources>

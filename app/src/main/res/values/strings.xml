@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">توشا</string>
+
+    <string name="account_pasargad_main">پاسارگاد اصلی</string>
+
+    <string name="account_pasargad_cheque">حساب دسته‌چک‌دار پاسارگاد</string>
+
+    <string name="account_wepod">حساب ویپاد</string>
+
+    <string name="account_blu">بلوبانک</string>
+
+    <string name="account_cash">نقدی</string>
+</resources>
