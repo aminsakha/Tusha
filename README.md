@@ -1,6 +1,9 @@
-# Tusha · توشا
+<p align="center">
+  <img src="docs/tusha-logo.png" alt="Tusha app logo" width="112">
+</p>
 
-**پول امروز، توشه فردا**
+<h1 align="center">Tusha · توشا</h1>
+<p align="center"><strong>پول امروز، توشه فردا</strong></p>
 
 Tusha is an open-source Android finance app with a Persian, right-to-left interface. It helps you review bank SMS transactions, track spending, and plan your budget around a Jalali financial cycle.
 
